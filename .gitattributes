@@ -10,7 +10,6 @@ Test_Dataset/** filter=lfs diff=lfs merge=lfs -text
 Test_Dataset_FFT/** filter=lfs diff=lfs merge=lfs -text
 vfdb/** filter=lfs diff=lfs merge=lfs -text
 vfdb整理3/** filter=lfs diff=lfs merge=lfs -text
-cache_3pkt_FFT.npz/** filter=lfs diff=lfs merge=lfs -text
-cache_3pkt.npz/** filter=lfs diff=lfs merge=lfs -text
 cache_3pkt.npz filter=lfs diff=lfs merge=lfs -text
 cache_3pkt_FFT.npz filter=lfs diff=lfs merge=lfs -text
+*.npz filter=lfs diff=lfs merge=lfs -text
